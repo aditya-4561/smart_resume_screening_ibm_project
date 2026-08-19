@@ -1,0 +1,6 @@
+{
+  "name": "IBM Smart Resume Screening & Candidate Ranking System",
+  "description": "AI-powered enterprise recruitment system for automated resume parsing, multi-dimensional candidate ranking, skill gap analysis, bias-free screening, and interview generation powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
