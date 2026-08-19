@@ -8,10 +8,17 @@
 [![Express](https://img.shields.io/badge/Express-4.21-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-3.7_Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.1-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Deployment](https://img.shields.io/badge/Deploy-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://smart-resume-screening-ibm-project.vercel.app/)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](LICENSE)
 
 <p align="center">
   <strong>An enterprise-grade, AI-powered recruitment intelligence platform for automated resume parsing, multi-dimensional candidate ranking, bias-free blind screening, job description audit, and tailored interview kit generation.</strong>
+</p>
+
+<p align="center">
+  <a href="https://smart-resume-screening-ibm-project.vercel.app/">
+    <img src="https://img.shields.io/badge/🔗%20Live%20Demo-Visit%20App-0070F3?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+  </a>
 </p>
 
 </div>
@@ -263,6 +270,9 @@ http://localhost:3000
 ---
 
 ## 🚢 Deployment
+
+### 🌐 Live Production Demo
+- **URL**: [https://smart-resume-screening-ibm-project.vercel.app/](https://smart-resume-screening-ibm-project.vercel.app/)
 
 ### Build for Production
 
